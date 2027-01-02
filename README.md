@@ -64,23 +64,108 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Knowtex is a company surfaced via the API Evangelist harvest backlog (source: vc-portfolio; backed by y-combinator) and added to the network as a stub for full-pipeline profiling.
+Knowtex is a Y Combinator-backed healthcare AI company that describes itself as "The Frontier AI Lab for Healthcare". It automates clinical workflows with AI-powered ambient voice technology, generating clinical documentation to reduce clinician effort, and develops its own clinical models and evaluation science, including the KnowBench benchmark for clinical AI. Knowtex works with health systems including the U.S. Department of Veterans Affairs. Its website lists no public developer API or documentation; access to its product is by demo request.
 
-**Areas:** Company
+**Areas:** Company · Healthcare · Artificial Intelligence · Clinical Documentation · Ambient Voice AI · Medical Scribe · Clinical Workflows
 
 ## Knowtex on APIs.io
 
 Everything profiled for Knowtex is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/knowtex/](https://apis.io/providers/knowtex/)** — or go straight to one of the APIs or properties below.
 
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Knowtex Domain Security](https://apis.io/security/knowtex/knowtex-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Knowtex Plans Pricing](https://apis.io/plans/knowtex/knowtex-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Knowtex Rate Limits](https://apis.io/rate-limits/knowtex/knowtex-rate-limits/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](http://www.knowtex.ai/)
+- [Website](https://www.knowtex.ai/)
+- [Support](https://www.knowtex.ai/contact-us)
+- [Blog](https://www.knowtex.ai/resources)
+- [Terms of service](https://www.knowtex.ai/terms-and-conditions)
+- [Privacy policy](https://www.knowtex.ai/privacy-policy)
 
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/knowtex/](https://apis.io/providers/knowtex/).
+**Kin Score 9.3** — minimal · rubric 0.47.0 · scored 2027-01-02
+
+| Facet | Score |
+|---|---|
+| Discoverability | 48.2 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 7.0 |
+| Access clarity | 17.0 |
+
+**Agent readiness 2.5** — human-only
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+| Account Automation | na |
+| Health API | na |
+| Credential Identity API | na |
+| OpenAPI Self Served | na |
+| Key Lifecycle API | na |
+| Webhook Operations | na |
+
+**Regulatory alignment 10.0** — Health
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/knowtex/](https://apis.io/providers/knowtex/).
 
 ## How this profile is made
 
